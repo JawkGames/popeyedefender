@@ -5,3 +5,4 @@ capacitor.config.json
 *.jks
 *.keystore
 dist/
+node_modules
